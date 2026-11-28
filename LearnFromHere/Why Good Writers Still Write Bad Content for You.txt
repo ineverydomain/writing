@@ -1,0 +1,359 @@
+If you hired a writer and you were disappointed by the results even though the writer was good and met all the qualifications or you are a writer who often faces the “lack of idea” issue, this article is for you.
+Let’s get started, I hope you learn something.
+There’s a strange thing that happens when a founder/someone hires a writer.
+The founder thinks:
+“Great. Now I don’t have to think about content anymore.”
+The writer thinks:
+“Great. Now the founder will give me everything I need to write.”
+Neither of those things happens.
+After some time the founder asks:
+“Can you write something about our new feature /some incident ?”
+The writer writes something.
+The founder replies:
+“Hmm. This doesn’t really sound like me.”
+The writer asks:
+“What should I change?”
+The founder:
+“I don’t know. It just doesn’t feel right.”
+And now everyone is spending hours editing a 500-word post.
+I’ve started calling the thing that prevents this Writer-Founder-Brand Compatibility.
+Coined the term last month (Very proud of it)
+A founder, a writer, and a brand can work incredibly well together.
+Or they can make each other miserable.
+Talent has nothing to do with it, you could be an amazing founder or engineer and writer could be the best ghostwriter (me) and you could still face this problem.
+It is not the matter of talent.
+It’s whether they understand what each person is actually supposed to do.
+The founder is not supposed to write the content
+But the founder is supposed to give the writer something to work with.
+This is where I think most founder-writer relationships go wrong.
+The founder says:
+“I hired you because I don’t have time to write.”
+Fair.
+But that doesn’t mean the founder can disappear from the process.
+The writer isn’t inside the business.
+They weren’t on the customer call where someone said something incredibly interesting.
+They weren’t in the product meeting where the team decided to kill a feature.
+They weren’t there when you lost a $50,000 deal
+They don't know you like your co-worker(don't tell them)
+They don’t know the argument you had with your co-founder.
+They don’t know the thing you’ve been thinking about for three weeks.
+You do.
+That’s your job.
+Not to actually write the post.
+To give the writer the raw material.
+So what does that actually look like?
+Let’s say it’s a random day.
+You have a 30-minute call with your writer.
+Don’t come prepared with:
+“I have three content ideas.”
+Instead, tell them what happened.
+Tell them about your internal meetings.
+“Actually, we’ve had three customers ask the same question about pricing.”
+The writer should go:
+“Wait, what are they asking?”
+You talk about it for a few minutes.
+The founder explains what customers are saying, why they keep hearing the same question, and how the company has been thinking about pricing.
+Now there’s a story.
+The post probably isn’t:
+“5 Things Every SaaS Company Should Know About Pricing.”
+That’s generic. Everyone has seen it and it’s AI slop.
+The interesting post might be about why the company changed its thinking about pricing after talking to customers.
+This is where a good writer earns their money.
+The founder doesn’t always know what’s worth writing about because they’re living it every day.
+The writer’s job is to listen for those little moments and say:
+“Wait. That’s interesting. Tell me more.”
+That’s a story.
+That’s an insight.
+That’s something someone might actually want to read.
+The founder supplied the insights and the writer found the idea of the content.
+That’s how the relationship should work.
+Your writer should not need a brief for everything
+This is the other mistake.
+Some founders give their writer a two-line brief and expect viral numbers.
+Topic: AI
+Angle: The future of AI
+CTA: Book a demo
+Good luck.
+A good growth writer should be able to take incomplete information and figure things out.
+If you tell them:
+“We’ve just changed our pricing.”
+They should ask why.
+Why did you change it?
+What wasn’t working?
+What did customers do before?
+Who benefited?
+Who didn’t?
+Did you make the product cheaper?
+More expensive?
+Did you remove a plan?
+Did sales become easier?
+Did you lose customers?
+
+There could be five great stories inside that one sentence.
+The writer’s job is to find them.
+That’s why I don’t think a growth writer should be treated like a person who simply turns briefs into words.
+They’re closer to an editor, researcher, interviewer, and storyteller who happens to write.
+The writer’s biggest responsibility is to fill the gaps
+The founder will forget things.
+They’ll assume something is obvious.
+They’ll tell you half a story.
+They’ll jump from point A to point D because they’ve been thinking about it for six months.
+The writer has to catch that.
+If the founder says:
+“Customers kept asking for this feature, so we built it.”
+The writer should probably ask:
+“Why didn’t you build it earlier?”
+That might be the actual story.
+Maybe the founder resisted for a year.
+Maybe they thought customers were wrong.
+Maybe the feature seemed small but ended up changing retention.
+That’s far more interesting than:
+“We launched our new feature.”
+The writer has to be curious.
+If they’re just waiting for instructions, they’re leaving half the value content on the table.
+A good piece of content is all about finding a cool angle to a simple story.
+But founders need to give writers enough context to become dangerous
+There’s a balance here.
+You can’t expect a writer to be proactive if you don’t let them understand the company.
+If all they get is:
+Product updates
+A content calendar
+Three bullet points
+A message saying “write this”
+they’ll eventually start producing generic content.
+Give them access to the things that help them understand how the business thinks.
+Customer calls.
+Sales objections.
+Product roadmaps.
+Support tickets.
+Customer reviews.
+Internal discussions.
+Competitor positioning.
+The founder’s own notes.
+Even the things that never become content are useful.
+Because the writer is building a mental model of the company.
+And that mental model is what eventually makes the writer good.
+Here’s the one week plan that I follow with my clients.
+It's not rocket science,
+It’s Just a simple weekly rhythm that I follow.
+Day 1 :
+30-45 minutes with the founder.
+The founder talks about the previous week.
+What happened?
+What changed?
+What surprised them?
+What are customers saying?
+What are they building?
+What annoyed them?
+What did they learn?
+What do they disagree with?
+I ask questions and take notes.
+I don’t write posts or create hooks or find content ideas at that moment, I just collect context.
+I use firefly to record the meeting for later, so I don’t miss the context.
+Here's the link : https://fireflies.ai/
+Day 2 : 
+I go through the conversation.
+Maybe there were 15 things mentioned.
+I pull out the five that have something interesting underneath them.
+For example:
+1. We are shipping a new feature
+2. We removed a feature customers asked for.
+3. I think gay guys are better builders.
+4. We raised prices and sales got easier.
+5. I am moving to NYC and I need leads
+Now I have actual angles. Not topics. Angles.
+That’s an important difference.
+“Pricing” is a topic.
+“Raising our price made sales easier” is an angle.
+The writer’s job is to find the angle.
+Day 3
+You don’t need a two-hour meeting.
+I simply send the founder the ideas on a google doc or Notion.
+We have a notion page setup for this work.
+The founder says:
+“Do this one.”
+“This one isn’t true anymore.”
+“I like this, but the reason is actually different.”
+“There’s a better story behind number four.”
+In Twenty minutes we are Done.
+The founder shouldn’t be writing the outline and the writer shouldn’t be deciding what the company believes.
+They should meet in the middle.
+Day 4 (I write)
+Now I go away and do the work.
+I research.
+I find examples.
+I build the argument.
+I write.
+And because I’ve spent the last few weeks/months learning how the founder thinks, I shouldn’t need to ask about every sentence.
+That’s the point of building context.
+Day 5 (Review)
+The founder reads it.
+Not with a red pen looking for grammatical mistakes.
+They ask:
+Is this true?
+Would I actually say this?
+Is the argument right?
+Did we miss the main part?
+Does this sound like us?
+Does this help build the brand we’re trying to build?
+Then the writer fixes it.
+And the content gets published the following week.
+And we all move to the next week and repeat the process.
+The feedback should get smaller over time
+This is one of the easiest ways to know whether the relationship is working.
+In month one, the founder might say:
+“I wouldn’t say it like this.”
+“We don’t use that word.”
+“This isn’t how we think about the problem.”
+Fine.
+The writer learns.
+A month later, those corrections should be happening less often.
+Three months later, the writer should be able to predict most of them.
+If you’re still having the exact same conversation every week:
+“Don’t make us sound too corporate.”
+“Don’t use generic startup language.”
+“We don’t say ‘revolutionary.’”
+Then the writer isn’t learning.
+Or the founder isn’t giving enough context.
+Either way, something is wrong.
+A good writer shouldn’t just produce content.
+They should become increasingly good at being you without pretending to be you.
+And yes, the writer should sometimes tell the founder they’re wrong
+This is important.
+The founder shouldn’t hire a writer who agrees with everything.
+If the founder says:
+“I want to write about why every startup needs a newsletter.”
+The writer should be allowed to say:
+“I don’t think that’s interesting.”
+If the founder says:
+“Let’s do a post about our new feature.”
+The writer should be able to say:
+“The feature isn’t the actual content. Why you built it is.”
+If the founder says:
+“Let’s post about our funding.”
+The writer should ask:
+“What do you actually want people to remember about it?”
+That’s useful.
+A writer who only follows instructions is a content operator.
+A growth writer should be able to think.
+The founder’s job is to keep the company interesting
+This is the part nobody wants to put in the content strategy.
+If you want good content, build a company that gives you something to talk about.
+- Talk to customers.
+- Launch things.
+- Break things.
+- Fix things.
+- Change your mind.
+- Try something that might not work.
+- Have strong opinions.
+- Make decisions.
+- Learn.
+If you’re doing all of that, you won’t have a lack of content problem.
+You’ll have too much material.
+A founder who spends the entire week building, talking to customers, making decisions, and learning should have dozens of things to tell their writer.
+If the founder’s call sounds like:
+“Nothing really happened last week. What should we post?”
+Then the problem is the founder and their company.
+Content can’t rescue a stagnant brand
+This is probably the most important part of the whole thing.
+A great writer can make a growing company look sharper.
+They can help people understand the product.
+They can turn customer stories into proof.
+They can turn the founder’s experience into authority.
+They can build a point of view around the company.
+But they can’t manufacture momentum forever.
+If the product hasn’t improved in six months…
+If customers aren’t saying anything new…
+If the company isn’t learning…
+If the founder hasn’t changed their mind about anything…
+Eventually the content becomes recycled shit.
+You get:
+“5 lessons I’ve learned as a founder.”
+Then:
+“3 things I wish I knew before starting.”
+Then:
+“Why most startups fail.”
+And then six months later you’re saying the same thing with a different hook and paraphrased by claude.
+That’s not a content strategy.
+A growing company creates new material naturally.
+The content should reflect that growth.
+The brand is the third person in the relationship
+This is why I call it Writer-Founder-Brand Compatibility.
+The founder and writer aren’t just trying to make posts perform.
+They’re building an association in someone’s head.
+What do we want to be known for?
+What do we have a strong opinion about?
+What problem do we understand unusually well?
+What do customers come to us for?
+What do we want someone to think when they hear our name?
+Those answers should influence what gets published.
+Imagine you’re building a cybersecurity company.
+You want to be known for deep technical expertise.
+But your founder spends six months posting:
+- 5 morning habits of successful founders
+- 7 productivity tools
+- AI news
+- Random leadership advice
+- Quotes from famous entrepreneurs
+Maybe some of those posts get likes.
+But six months later, what does the market associate you with?
+Probably nothing.
+Compare that with a founder who spends six months talking deeply about one problem their customers actually face.
+They share what they’ve learned.
+They disagree with common approaches.
+They explain complicated things simply.
+They show what the company is discovering.
+They publish customer stories.
+
+Now there’s an association.
+That’s what content should be doing.
+Not just generating impressions.
+Building the actual memory.
+The founder should own the point of view
+You can outsource the writing.
+You can outsource research.
+You can outsource editing.
+You can outsource distribution.
+But you can’t outsource what you believe.
+That’s the founder’s unfair advantage.
+The writer can ask:
+“Why do you believe that?”
+They can challenge it.
+They can make it clearer.
+They can find evidence by research.
+They can turn it into a story.
+But the opinion needs to come from somewhere.
+If your writer is deciding what you believe every week because you don’t have a point of view, your content will eventually sound like everybody else’s.
+The best founder content doesn’t feel like polished words.
+It feels like someone who has spent years thinking about a problem finally saying what they actually think.
+A founder should not be dependent on the writer
+It should be the opposite.
+The longer they work together, the less the founder should have to explain.
+In the beginning:
+“Here’s what happened. Here’s the context. Here’s what I think.”
+A few months later:
+“Had an interesting customer call today. They said something weird about onboarding.”
+The writer knows what to ask.
+Eventually:
+“We had a weird customer call today.”
+And the writer replies:
+“That’s the story. Send me the details.”
+That’s when it gets good.
+The writer has enough context to see things the founder might not even notice.
+The founder has enough trust to let the writer run with them.
+The content starts coming out of the company’s actual work.
+And the brand starts getting sharper with every content piece.
+That’s the system
+The founder’s job is to live the stories.
+The writer’s job is to find the story inside them.
+The brand’s job is to give those stories a direction.
+The founder brings the raw material.
+The writer brings the judgment, research, structure, and words.
+The audience tells you what resonates.
+That feedback goes back into the business.
+Then the whole thing starts again.
+Build → learn → capture → write → publish → listen → build again.
+That’s a content system and it’s better than a content calendar. 
+And if the founder is building something worth talking about, the writer is curious enough to find what’s interesting, and both of them care about where the brand is going, you’ll eventually reach the point where content stops feeling like a weekly work.
+It becomes a natural byproduct of the company getting better.
+That’s what Writer-Founder-Brand Compatibility should look like.
